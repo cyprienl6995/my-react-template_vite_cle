@@ -13,7 +13,7 @@ ne contient que le process principal et le preload.
 
 ## Cycle de vie
 
-- **Dev** : `npm run dev:electron` → `VITE_DEV_SERVER_URL` est injecté, `main.ts` charge l'URL Vite et ouvre les DevTools.
+- **Dev** : `npm run dev` (ou `npm run dev:electron`) → le plugin injecte `VITE_DEV_SERVER_URL` et lance Electron automatiquement ; `main.ts` charge l'URL Vite et ouvre les DevTools.
 - **Prod** : `npm run build:electron` → `main.ts` charge `dist/index.html` via `loadFile`.
 
 ## IPC

@@ -6,7 +6,7 @@ Le template se lance comme site web ou comme application de bureau. Le même cod
 
 ## Parcours
 
-1. Le développeur lance `npm run dev:electron`.
+1. Le développeur lance `npm run dev` : le serveur web démarre et Electron s'ouvre.
 2. Electron ouvre une fenêtre et y charge l'application.
 3. Le développeur modifie le code React, la fenêtre se met à jour.
 

@@ -1,3 +1,18 @@
+# Dependencies
+node_modules
+.pnp
+.pnp.*
+
+# Build output
+dist
+dist-electron
+dist-ssr
+*.tsbuildinfo
+
+# Electron packaging (electron-builder / electron-forge)
+out
+release
+
 # Logs
 logs
 *.log
@@ -7,10 +22,19 @@ yarn-error.log*
 pnpm-debug.log*
 lerna-debug.log*
 
-node_modules
-dist
-dist-electron
-dist-ssr
+# Caches
+.eslintcache
+coverage
+
+# Deploy
+.vercel
+
+# Environment variables — keep the example file
+.env
+.env.*
+!.env.example
+
+# Local overrides
 *.local
 
 # Playwright
@@ -24,6 +48,7 @@ dist-ssr
 !.vscode/extensions.json
 .idea
 .DS_Store
+Thumbs.db
 *.suo
 *.ntvs*
 *.njsproj

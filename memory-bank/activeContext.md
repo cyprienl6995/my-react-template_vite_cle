@@ -4,6 +4,7 @@
 Playwright installé et configuré pour le web **et** Electron : les tests E2E sont prêts à tourner.
 
 ## Changements récents
+- `npm run dev` lance le serveur Vite **et** Electron (`vite --mode electron`) ; `npm run dev:web` (web seul) ajouté ; `playwright.config.ts` (webServer) pointe sur `dev:web`
 - Playwright web : `playwright.config.ts`, dossier `tests/` (test de fumée), scripts npm `test:e2e*`
 - Playwright Electron : `playwright.electron.config.ts`, `tests/electron/` (fenêtre, IPC `ping`, sécurité), scripts `test:e2e:electron` et `test:e2e:all`
 - `tsconfig.e2e.json` (module `esnext`, résolution `bundler`, lib DOM) couvre `tests/` et les deux configs Playwright

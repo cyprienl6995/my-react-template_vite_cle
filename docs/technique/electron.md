@@ -7,7 +7,7 @@
 
 ## Switch web ou Electron
 
-`vite.config.ts` active le plugin selon le mode Vite. `npm run dev:electron` passe `--mode electron`, ce qui marche sur toutes les plateformes. `ELECTRON=true vite` reste accepté sur Unix.
+`vite.config.ts` active le plugin selon le mode Vite. `npm run dev` et `npm run dev:electron` passent `--mode electron`, ce qui marche sur toutes les plateformes : le plugin lance alors Electron automatiquement (le serveur Vite reste disponible sur `http://localhost:5173`). `npm run dev:web` garde un serveur web seul (sans Electron). `ELECTRON=true vite` reste accepté sur Unix.
 
 `electron()` renvoie une `Promise<Plugin[]>`, la config est donc `async` et attend la promesse.
 

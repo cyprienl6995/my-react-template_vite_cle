@@ -1,6 +1,6 @@
 # Electron
 
-- Mode Electron activé via `--mode electron` (`npm run dev:electron` / `npm run build:electron`), cross-platform. Le fallback Unix `ELECTRON=true vite` reste accepté. Voir `vite.config.ts`.
+- Mode Electron activé via `--mode electron` (`npm run dev` lance le serveur web **et** Electron, alias `npm run dev:electron` ; `npm run build:electron`), cross-platform. Web seul : `npm run dev:web`. Le fallback Unix `ELECTRON=true vite` reste accepté. Voir `vite.config.ts`.
 - Ne jamais accéder à Node/Electron directement dans le renderer : tout passe par `contextBridge` (`electron/preload.ts` → `window.electronAPI`).
 - Sécurité : garder `contextIsolation` et `sandbox` activés, `nodeIntegration` désactivé, CSP stricte (`'self'`).
 - IPC : privilégier le pattern `invoke`/`handle` (requête/réponse). Valider les arguments reçus du renderer. Renvoyer un type résultat `{ success, data, error }` pour ne pas perdre le contexte d'erreur.

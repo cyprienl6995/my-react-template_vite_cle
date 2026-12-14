@@ -12,7 +12,7 @@ Playwright pilote un navigateur réel et vérifie les parcours de l'application.
 `playwright.config.ts` définit :
 
 - `testDir: './tests'` : dossier des tests.
-- `webServer` : lance `npm run dev` et attend `http://localhost:5173`. Le port est surchargeable par la variable `PORT`.
+- `webServer` : lance `npm run dev:web` (serveur web seul, sans Electron) et attend `http://localhost:5173`. Le port est surchargeable par la variable `PORT`.
 - `baseURL` : les tests naviguent avec des chemins relatifs (`page.goto('/')`).
 - `projects` : un projet par moteur (`chromium`, `firefox`, `webkit`).
 - `reporter: 'html'` : rapport HTML dans `playwright-report/`.

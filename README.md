@@ -38,23 +38,24 @@ tester et documenter.
 
 ```bash
 npm install
-npm run dev        # web : http://localhost:5173
+npm run dev        # web (http://localhost:5173) + fenêtre Electron
 ```
 
-Application de bureau :
+Serveur web seul (sans Electron) :
 
 ```bash
-npm run dev:electron
+npm run dev:web
 ```
 
 ## Scripts
 
 | Script | Rôle |
 | --- | --- |
-| `npm run dev` | Serveur de dev web (Vite, HMR) |
+| `npm run dev` | Dev complet : serveur Vite (HMR) **+ fenêtre Electron** |
+| `npm run dev:web` | Serveur de dev web seul (Vite, HMR, sans Electron) |
 | `npm run build` | Build web de production (`dist/`) |
 | `npm run preview` | Prévisualise le build web |
-| `npm run dev:electron` | Application Electron en dev (`--mode electron`) |
+| `npm run dev:electron` | Alias de `npm run dev` (mode Electron) |
 | `npm run build:electron` | Build Electron (`dist/` + `dist-electron/`) |
 | `npm run start:electron` | Lance le build Electron |
 | `npm run lint` | Analyse ESLint |
@@ -144,8 +145,7 @@ Pour ajouter un skill : copier son dossier dans `.agents/skills/`, l'inscrire da
 
 Par défaut, le template est double (web + Electron). Pour un usage **desktop uniquement** :
 
-1. `package.json` — faire pointer les scripts par défaut sur Electron :
-   - `"dev": "vite --mode electron"`
+1. `package.json` — `dev` lance déjà Electron ; faire pointer le build par défaut sur Electron :
    - `"build": "tsc -b && vite build --mode electron"`
    (garder `start:electron` pour lancer le build)
 2. `vite.config.ts` — toujours activer le plugin Electron (retirer la condition `isElectronMode`).

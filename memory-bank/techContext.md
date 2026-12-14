@@ -12,8 +12,9 @@ Electron en option via vite-plugin-electron.
 - Règles Cline : `.clinerules/`
 
 ## Setup
-- `npm install` puis `npm run dev` (web)
-- `npm run dev:electron` (application de bureau)
+- `npm install` puis `npm run dev` (serveur Vite + fenêtre Electron)
+- `npm run dev:web` (serveur web seul, sans Electron)
+- `npm run dev:electron` (alias de `npm run dev`)
 - Tests E2E web : Playwright installé et configuré — `npm run test:e2e` (navigateurs via `npx playwright install`)
 - Tests E2E Electron : `npm run test:e2e:electron` (module `_electron`, build `dist-electron/`) ; tout lancer avec `npm run test:e2e:all`
 

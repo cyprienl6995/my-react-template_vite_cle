@@ -52,7 +52,8 @@ const routes = (
 3. Vérifie la navigation.
 
 ```bash
-npm run dev   # web : http://localhost:5173/about
+npm run dev        # web (http://localhost:5173/about) + fenêtre Electron
+npm run dev:web    # serveur web seul
 ```
 
 ## Créer un store Zustand
